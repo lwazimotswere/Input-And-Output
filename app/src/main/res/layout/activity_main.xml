@@ -22,7 +22,7 @@
         android:layout_height="wrap_content"
         android:text="Click Me"
         tools:layout_editor_absoluteX="154dp"
-        tools:layout_editor_absoluteY="472dp" />
+        tools:layout_editor_absoluteY="560dp" />
 
     <EditText
         android:id="@+id/editTextText"
@@ -32,6 +32,6 @@
         android:inputType="text"
         android:text="Name"
         tools:layout_editor_absoluteX="100dp"
-        tools:layout_editor_absoluteY="204dp" />
+        tools:layout_editor_absoluteY="150dp" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
