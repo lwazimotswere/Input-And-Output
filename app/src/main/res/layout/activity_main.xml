@@ -35,4 +35,12 @@
         tools:layout_editor_absoluteX="100dp"
         tools:layout_editor_absoluteY="150dp" />
 
+    <Switch
+        android:id="@+id/switchZulu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Zulu"
+        tools:layout_editor_absoluteX="158dp"
+        tools:layout_editor_absoluteY="243dp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
