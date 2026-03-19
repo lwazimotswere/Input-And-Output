@@ -17,19 +17,43 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+
+        //Button using ID
+        val clickButton = findViewById<Button>(R.id.clickButton)
+
+        //Adding code to button
+        clickButton?.setOnClickListener {
+            Toast.makeText(this@MainActivity, "Button clicked!",
+                Toast.LENGTH_LONG).show()
+
+
+        }
         setContentView(R.layout.activity_main)
 
-        val clickButton = findViewById<Button>(R.id.clickButton)
         val helloText = findViewById<EditText>(R.id.helloText)
         val switchZulu = findViewById<Switch>(R.id.switchZulu)
-        val nameText = findViewById< TextView>(R.id.nameText)
+        val nameText = findViewById<TextView>(R.id.nameText)
 
-        
+        //Add to code the button that happens after clicked
+        clickButton.setOnClickListener {
+            helloText.text = "Welcome, ${nameText.text}!"
+
+            val switchZulu = findViewById<Switch>(R.id.switchZulu)
+
+            clickButton?.setOnClickListener {
+                var greeting : String
+                val zulu: Boolean = switchZulu.isChecked
+                val age = 20
+                if (zulu) {
+                    greeting = "Sawubona, ${nameText.text}!"
+                }
+            }
+        }
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+
     }
-}
